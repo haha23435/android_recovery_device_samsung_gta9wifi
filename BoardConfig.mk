@@ -88,7 +88,9 @@ BOARD_SAMSUNG_DYNAMIC_PARTITIONS_SIZE := 11739856896
 TARGET_BOARD_PLATFORM := mt6789
 
 # touchscreen
-TW_LOAD_VENDOR_MODULES := "touch_common.ko hxchipset.ko jdchipset.ko"
+TW_LOAD_VENDOR_MODULES := "board_id_status.ko touch_common.ko hxchipset.ko"
+TW_WHITELIST_INPUT := "himax-touchscreen"
+TW_INPUT_BLACKLIST := "hbtp_vm\x0asec_touchscreen\x0amtk-kpd\x0amtk-pmic-keys"
 
 # PRODUCT_COPY_FILES directives.
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
